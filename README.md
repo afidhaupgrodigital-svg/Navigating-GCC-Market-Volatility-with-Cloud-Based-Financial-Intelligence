@@ -1,0 +1,2 @@
+# Navigating-GCC-Market-Volatility-with-Cloud-Based-Financial-Intelligence
+The transition to accounting software for small business online is no longer a matter of convenience; it is a matter of compliance and disaster recovery.  In a traditional setup, your financial history lives on a hard drive or a local server. If that hardware fails, the business faces an existential threat during a tax audit.
